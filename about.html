@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="about.css">
+
+
+
+</head>
+<body>
+    
+    <header>
+        <div class="logo" aria-label="the dessert house logo">
+            <a href="index.html"> <img src="The Dessert house (2)/Group 8.png" alt="img"></a>
+            <span> The Dessert House</span>
+        </div>
+        <nav>
+            <a href="about.html" aria-label="about us">About Us</a>
+                      <div class="nav-link-wrapper">
+                    <a href="#" class="nav-link" id="dessertsLink">Desserts</a>
+                    <div class="desserts-dropdown" id="dessertsDropdown">
+                        <a href="all dessert.html">All Desserts</a>
+                        <a href="pastries.html">Pastry</a>
+                        <a href="brownies.html">Brownies</a>
+                        <a href="tart.html">Tart</a>
+                        <a href="tea-cakes.html">Tea Cake</a>
+                        <a href="cup cakes.html">Cup Cake</a>
+                        <a href="jar cakes.html">Jar Cake</a>
+                        <a href="combos.html">Combos</a>
+                    </div>
+                </div>
+            <a href="contact.html" aria-label="contact">Contact</a>
+            <!-- <div class="search-condainer" role="search">
+            <input type="search" aria="label=search" placeholder="search..">
+            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 26 26">
+<path d="M 10 0.1875 C 4.578125 0.1875 0.1875 4.578125 0.1875 10 C 0.1875 15.421875 4.578125 19.8125 10 19.8125 C 12.289063 19.8125 14.394531 19.003906 16.0625 17.6875 L 16.9375 18.5625 C 16.570313 19.253906 16.699219 20.136719 17.28125 20.71875 L 21.875 25.34375 C 22.589844 26.058594 23.753906 26.058594 24.46875 25.34375 L 25.34375 24.46875 C 26.058594 23.753906 26.058594 22.589844 25.34375 21.875 L 20.71875 17.28125 C 20.132813 16.695313 19.253906 16.59375 18.5625 16.96875 L 17.6875 16.09375 C 19.011719 14.421875 19.8125 12.300781 19.8125 10 C 19.8125 4.578125 15.421875 0.1875 10 0.1875 Z M 10 2 C 14.417969 2 18 5.582031 18 10 C 18 14.417969 14.417969 18 10 18 C 5.582031 18 2 14.417969 2 10 C 2 5.582031 5.582031 2 10 2 Z M 4.9375 7.46875 C 4.421875 8.304688 4.125 9.289063 4.125 10.34375 C 4.125 13.371094 6.566406 15.8125 9.59375 15.8125 C 10.761719 15.8125 11.859375 15.433594 12.75 14.8125 C 12.511719 14.839844 12.246094 14.84375 12 14.84375 C 8.085938 14.84375 4.9375 11.695313 4.9375 7.78125 C 4.9375 7.675781 4.933594 7.574219 4.9375 7.46875 Z"></path>
+</svg>
+  </div> -->
+
+   <div class="nav-right">
+                <div class="search-wrapper">
+                    <button class="search-btn" id="searchBtn">
+                        <span class="search-icon">🔍</span>
+                        <span class="search-text">Search</span>
+                    </button>
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-content">
+                            <div class="search-categories">
+                               <a href="brownies.html" ><div class="category-item">Brownies</div></a>
+                                <a href="pastries.html"><div class="category-item">Pastry</div></a>
+                                <a href="cup cakes.html"><div class="category-item">Cup cake</div></a>
+                                <a href="tart.html"><div class="category-item">Tart</div></a>
+                               <a href="tea-cakes.html"><div class="category-item">Tea cake</div></a>
+                                <a href="jar cakes.html"><div class="category-item">Jar cake</div></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+  <button class="login-btn" id="loginBtn" aria-label="login or sing up">Log in / Sign Up </button>
+
+      <!-- Login/Sign Up Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">✕</button>
+            <h2 class="modal-title">Login / Sign Up</h2>
+            <div class="modal-form">
+                <input type="email" class="email-input" placeholder="Enter Email ID">
+                <a href="#" class="mobile-link">With Mobile</a>
+                <button class="otp-btn" id="getOtpBtn">
+                    Get OTP
+                    <span class="arrow">→</span>
+                </button>
+                <p class="disclaimer">
+                    By continuing I agree to The Dessert House's 
+                    <a href="#">Terms and Conditions</a> and 
+                    <a href="#">Privacy Policy</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+        </nav>
+    </header>
+
+
+
+
+
+<main>
+
+    <h2>About Us</h2>
+    <h3>Food of The Gods, Fresh Baked!</h3>
+    <p  class="subtitle">
+        Since 2024,we,ve been serving our guests the best quality treats,
+        traditionally made and presented with care.
+    </p>
+
+<section class="info-column"aria-label="key features of the dessert house">
+<div class="info-left">
+    <div>
+        <h4>AUTHENTIC RECIPES</h4>
+        <P>Our prodicgs are based on traditionl  home-style recipes using fresh ingredients</P>
+    </div>
+    <div>
+        <h4>BAKED WITH LOVE</h4>
+        <P>Our passion for baking is poured into every recipe,serving smiles on a plate everyday.</P>
+    </div>
+</div>
+
+<div class="center-image" aria-label="true">
+    <img src="The Dessert house (2)/about dessert house.jpg">
+</div>
+
+<div class="info-right">
+    <div>
+    <h4>COMMITTED TO QUALITY</h4>
+    <p> From our imgredients to our kitchen operations and guest services,
+        we always prioritize quality.
+    </p>
+</div>
+<div>
+    <h4>HONESTLY PRICED</h4>
+    <p>
+   We constantly strive to offer the nest products at the right prices.
+    </P>
+</div>
+</div>
+</section>
+
+<p class="about-text">
+    "The dessert house" would be a dedicated establishment for sweet foods and induigent range of <br>
+    offerings that include brownies,cakes,chocolate,breads, and savouries.<br>,<br>
+
+    From our humble beginnings in 2024, when the first The dessert house pastry store opended its doors<br>
+    at the palce of Karaikudi,Tamil Nadu,India, We've grown to become a pan-india chain of pastisseries<br>
+    with stores in over 10 cities. <br>  <br>
+
+    Our mission is to spread happiness by serving smiles on  Plate, and this journey continues as we open<br>
+    The dessert house pastisseries across the country.
+
+</p>
+
+<section class="stats-cards" aria-label="company stats">
+  <div class="stat-card">
+    <span class="stat-icon">🧁</span>
+    <span class="stat-title">Founded in 2024</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="stat-icon">📍</span>
+    <span class="stat-title">10 Cities</span>
+  </div>
+
+  <div class="stat-card">
+    <span class="stat-icon">🎁</span>
+    <span class="stat-title">20+ Unique Desserts</span>
+  </div>
+
+  <p class="stats-note">
+    <small>We as a brand believe in the power of wishes.</small>
+  </p>
+</section>
+   
+</section>
+
+<section class="pink-section">
+ <strong>Remenber the days when you belived anything was possible?</strong>
+ <p>When dreams felt like they were within reach?We want to bring that sense of wonder back to your life.</p>
+ <p>With every cake we create, we aim to spark joy and remaind you that dreams do come true.</p>
+ <p>At the heart of our journey is constant innovation. Our in-house R & D centre helps us discover new flavours, reimagine classic desserts, and craft experiences that delight with every bite.</p>
+ <p>This  commitment to ceativity and  quality has not won hearts but also earned us industry recognition, including winning the Swiggy Award for Best Dessert Brand a milestone that sweetly affirms our misson.</p>
+ <img src="The Dessert house (2)/red-velvet-single-jar-cake-jar1288redv-AAA 1.png" alt="img">
+</section>
+
+
+
+<section class="pink-section-wrapper">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 1200 160"
+       preserveAspectRatio="none"
+       width="100%" height="90">
+    <!-- white background (page) -->
+    <rect width="1200" height="160" fill="#ffffff" />
+
+    <!-- pink wave -->
+    <path d="M0,80 
+             C 150,120 300,40 450,80 
+             C 600,120 750,40 900,80 
+             C 1050,120 1125,60 1200,80 
+             L1200,160 L0,160 Z"
+          fill="#d81b4c" />
+
+    <!-- text on wave -->
+    <text x="600" y="110" text-anchor="middle" fill="#ffffff"
+          font-family="Poppins, Arial, sans-serif"
+          font-size="22" font-weight="500">
+      Swiggy Award for Best Dessert Brand
+    </text>
+  </svg>
+</section>
+</section>
+</main>
+
+
+<!-- Footer -->
+<footer class="dessert-footer">
+  <!-- scalloped top -->
+  <div class="footer-scallop">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" preserveAspectRatio="none">
+      <path d="
+        M0,40
+        C60,70 120,70 180,40
+        C240,10 300,10 360,40
+        C420,70 480,70 540,40
+        C600,10 660,10 720,40
+        C780,70 840,70 900,40
+        C960,10 1020,10 1080,40
+        C1140,70 1200,70 1260,40
+        L1200,0 L0,0 Z"
+        fill="#f05b7a"/>
+    </svg>
+  </div>
+
+  <!-- main footer content -->
+  <div class="footer-inner">
+    <!-- left: logo -->
+    <div class="footer-col footer-brand">
+      <div class="brand-logo">
+        <span class="cupcake">
+            <img src="The Dessert house (2)/Group 8.png">
+        </span>
+      </div>
+      <div class="brand-name">The Dessert House</div>
+    </div>
+
+    <!-- middle: quick links -->
+    <div class="footer-col footer-links">
+      <h3>Quick links</h3>
+      <div class="links-grid">
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="all dessert.html">Desserts</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="blog.html">Blogs</a></li>
+        </ul>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms and Conditions</a></li>
+          <li><a href="refund policy.html">Refund Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- right: contact -->
+    <div class="footer-col footer-contact">
+      <ul>
+        <li><span class="icon">📞</span> +91 987 654 3210</li>
+        <li><span class="icon">✉️</span> contact@thedesserthouse.in</li>
+      </ul>
+      <div class="social-row">
+        <a href="#" class="social yt">▶</a>
+        <a href="#" class="social fb">f</a>
+        <a href="#" class="social ig">⌾</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- bottom bar -->
+  <div class="footer-bottom">
+    2024 @thedesserthousein
+  </div>
+</footer>
+
+<script>
+// Wait for DOM to be fully loaded
+document.addEventListener('DOMContentLoaded', function() {
+    // Desserts Dropdown Toggle
+    const dessertsLink = document.getElementById('dessertsLink');
+    const dessertsDropdown = document.getElementById('dessertsDropdown');
+
+    if (dessertsLink && dessertsDropdown) {
+        dessertsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            dessertsDropdown.classList.toggle('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!dessertsLink.contains(e.target) && !dessertsDropdown.contains(e.target)) {
+                dessertsDropdown.classList.remove('show');
+            }
+        });
+    }
+
+    // Search Overlay Toggle
+    const searchBtn = document.getElementById('searchBtn');
+    const searchOverlay = document.getElementById('searchOverlay');
+
+    if (searchBtn && searchOverlay) {
+        searchBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            searchOverlay.classList.toggle('show');
+        });
+
+        // Close search overlay when clicking outside
+        searchOverlay.addEventListener('click', (e) => {
+            if (e.target === searchOverlay) {
+                searchOverlay.classList.remove('show');
+            }
+        });
+    }
+
+    // Login Modal Toggle
+    const loginBtn = document.getElementById('loginBtn');
+    const loginModal = document.getElementById('loginModal');
+    const closeModal = document.getElementById('closeModal');
+
+    if (loginBtn && loginModal) {
+        loginBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.classList.add('show');
+        });
+    }
+
+    if (closeModal && loginModal) {
+        closeModal.addEventListener('click', () => {
+            loginModal.classList.remove('show');
+        });
+
+        // Close modal when clicking outside
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.remove('show');
+            }
+        });
+    }
+
+    // Get OTP Button Handler
+    const getOtpBtn = document.getElementById('getOtpBtn');
+
+    if (getOtpBtn && loginModal) {
+        getOtpBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            // Show success alert
+            alert('Login Successful!');
+            
+            // Close modal
+            loginModal.classList.remove('show');
+            
+            // Redirect to home page (refresh current page)
+            window.location.href = 'index.html';
+        });
+    }
+});
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+</main>
+
+
+
+</body>
+</html>

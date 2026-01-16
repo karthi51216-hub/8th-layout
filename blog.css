@@ -1,0 +1,426 @@
+
+
+
+/*blogs*/
+body {
+    font-family: 'Arial', sans-serif;
+ 
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.blog-post {
+    display: flex;
+    margin-bottom: 60px;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.blog-image-container {
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid #ffb6c1;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.date-title-box {
+    background-color: #ffe4e1;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ffb6c1;
+}
+
+.date-title-box .date {
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.date-title-box .image-title {
+    font-size: 0.95em;
+    color: #333;
+    line-height: 1.4;
+}
+
+.blog-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-title {
+    color: #c71585;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.blog-text {
+    margin-bottom: 25px;
+}
+
+.blog-text p {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1em;
+    line-height: 1.7;
+}
+
+.subtitle {
+    color: #c71585;
+    font-size: 1.3em;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.quotes-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.quotes-list li {
+    margin-bottom: 12px;
+    padding-left: 25px;
+    position: relative;
+    color: #333;
+    font-size: 1em;
+    line-height: 1.7;
+}
+
+.quotes-list li::before {
+    content: '"';
+    position: absolute;
+    left: 0;
+    color: #c71585;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.expandable-content {
+    display: none;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ffe4e1;
+}
+
+.expandable-content p {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1em;
+    line-height: 1.7;
+}
+
+.expandable-content .subtitle {
+    margin-top: 20px;
+}
+
+.read-more-btn {
+    background-color: #c71585;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    font-weight: 500;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-self: center;
+    margin-top: 10px;
+}
+
+.read-more-btn:hover {
+    background-color: #a0126b;
+}
+
+.read-more-btn:active {
+    transform: scale(0.98);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    /* navbar */
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 16px 14px;
+    }
+
+    header nav {
+        width: 100%;
+        margin-top: 8px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        row-gap: 8px;
+    }
+
+    .search-condainer {
+        margin-left: auto;
+    }
+
+    .login-btn {
+        margin-left: 0;
+    }
+
+    /* blogs layout */
+    .blog-post {
+        flex-direction: column;
+    }
+    
+    .blog-image-container {
+        flex: 1;
+        width: 100%;
+    }
+    
+    .blog-image {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto 15px;
+        display: block;
+    }
+    
+    .page-title {
+        font-size: 2em;
+    }
+    
+    .blog-title {
+        font-size: 1.5em;
+    }
+    
+    .subtitle {
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 480px) {
+    /* navbar stacks */
+    header nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .search-condainer {
+        width: 100%;
+    }
+
+    .search-condainer input[type="search"] {
+        width: 100%;
+    }
+
+    .login-btn {
+        align-self: stretch;
+        text-align: center;
+    }
+
+    /* blogs */
+    .container {
+        padding: 10px;
+    }
+    
+    .page-title {
+        font-size: 1.8em;
+        margin-bottom: 30px;
+    }
+    
+    .blog-title {
+        font-size: 1.3em;
+    }
+    
+    .read-more-btn {
+        padding: 10px 25px;
+        font-size: 0.9em;
+    }
+}
+
+
+/*footer*/
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* main footer wrapper */
+.dessert-footer {
+  background: #ffd9dd;              /* light pink */
+  color:#4d1d26;                  /* dark text */
+  padding-top: 0;
+  position: relative;
+}
+
+/* scalloped top svg */
+.footer-scallop {
+  line-height: 0;
+}
+.footer-scallop svg {
+  width: 100%;
+  height: 40px;
+  display: block;
+}
+
+/* footer inner layout */
+.footer-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 25px 40px 30px;
+  border-top: 2px solid #f7aab7;    /* thin top line like in image */
+}
+
+/* columns */
+.footer-col {
+  flex: 1;
+}
+
+/* brand block */
+.footer-brand {
+  max-width: 220px;
+  text-align: center;
+  border-right: 1px solid #f3a3af;
+  padding-right: 30px;
+}
+.brand-logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-logo .cupcake {
+  font-size: 42px;
+}
+.brand-name {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* links block */
+.footer-links {
+  border-right: 1px solid #f3a3af;
+  padding: 0 30px;
+}
+.footer-links h3 {
+  text-align: center;
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.links-grid {
+  display: flex;
+  gap: 40px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-links li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.footer-links a {
+  color: inherit;
+  text-decoration: none;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* contact + socials */
+.footer-contact {
+  padding-left: 30px;
+  text-align: left;
+}
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+.footer-contact li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.footer-contact .icon {
+  margin-right: 8px;
+}
+
+/* social icons (simple circles) */
+.social-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+.social {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+}
+.social.yt { background: #ff0000; }
+.social.fb { background: #1877f2; font-weight: 700; }
+.social.ig {
+  background: radial-gradient(circle at 30% 30%, #feda77, #d62976, #4f5bd5);
+}
+
+/* bottom copyright bar */
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  padding: 6px 10px 10px;
+  color: #4d1d26;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .footer-brand,
+  .footer-links,
+  .footer-contact {
+    border-right: none;
+    padding: 10px 0;
+  }
+  .footer-contact {
+    text-align: center;
+  }
+}

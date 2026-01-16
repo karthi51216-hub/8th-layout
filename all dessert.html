@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all desserts</title>
+    <link rel="stylesheet" href="all dessert.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    
+</head>
+<body>
+
+  <!-- Header/Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <a href="index.html"><img src="The Dessert house (2)/Group 8.png" alt="Logo"></a>
+                </div>
+                <div class="logo-text">The Dessert House</div>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="about.html" class="nav-link">About Us</a>
+                <div class="nav-link-wrapper">
+                    <a href="#" class="nav-link" id="dessertsLink">Desserts</a>
+                    <div class="desserts-dropdown" id="dessertsDropdown">
+                        <a href="all dessert.html">All Desserts</a>
+                        <a href="pastries.html">Pastry</a>
+                        <a href="brownies.html">Brownies</a>
+                        <a href="tart.html">Tart</a>
+                        <a href="tea-cakes.html">Tea Cake</a>
+                        <a href="cup cakes.html">Cup Cake</a>
+                        <a href="jar cakes.html">Jar Cake</a>
+                        <a href="combos.html">Combos</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-right">
+                <div class="search-wrapper">
+                    <button class="search-btn" id="searchBtn">
+                        <span class="search-icon">🔍</span>
+                        <span class="search-text">Search</span>
+                    </button>
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-content">
+                            <div class="search-categories">
+                               <a href="brownies.html"><div class="category-item">Brownies</div>
+                                <a href="pastries.html">
+                                <div class="category-item">Pastry</div></a>
+                                <a href="cup cakes.html"><div class="category-item">Cup cake</div></a>
+                                <a href="tart.html"><div class="category-item">Tart</div></a>
+                                <a href="tea-cakes.html"><div class="category-item">Tea cake</div></a>
+                               <a href="jar cakes.html"><div class="category-item">Jar cake</div></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="login-btn" id="loginBtn">Log In / Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Login/Sign Up Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">✕</button>
+            <h2 class="modal-title">Login / Sign Up</h2>
+            <div class="modal-form">
+                <input type="email" class="email-input" placeholder="Enter Email ID">
+                <a href="#" class="mobile-link">With Mobile</a>
+                <button class="otp-btn" id="getOtpBtn">
+                    Get OTP
+                    <span class="arrow">→</span>
+                </button>
+                <p class="disclaimer">
+                    By continuing I agree to The Dessert House's 
+                    <a href="#">Terms and Conditions</a> and 
+                    <a href="#">Privacy Policy</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+<script>
+// Wait for DOM to be fully loaded
+document.addEventListener('DOMContentLoaded', function() {
+    // Desserts Dropdown Toggle
+    const dessertsLink = document.getElementById('dessertsLink');
+    const dessertsDropdown = document.getElementById('dessertsDropdown');
+
+    if (dessertsLink && dessertsDropdown) {
+        dessertsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            dessertsDropdown.classList.toggle('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!dessertsLink.contains(e.target) && !dessertsDropdown.contains(e.target)) {
+                dessertsDropdown.classList.remove('show');
+            }
+        });
+    }
+
+    // Search Overlay Toggle
+    const searchBtn = document.getElementById('searchBtn');
+    const searchOverlay = document.getElementById('searchOverlay');
+
+    if (searchBtn && searchOverlay) {
+        searchBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            searchOverlay.classList.toggle('show');
+        });
+
+        // Close search overlay when clicking outside
+        searchOverlay.addEventListener('click', (e) => {
+            if (e.target === searchOverlay) {
+                searchOverlay.classList.remove('show');
+            }
+        });
+    }
+
+    // Login Modal Toggle
+    const loginBtn = document.getElementById('loginBtn');
+    const loginModal = document.getElementById('loginModal');
+    const closeModal = document.getElementById('closeModal');
+
+    if (loginBtn && loginModal) {
+        loginBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.classList.add('show');
+        });
+    }
+
+    if (closeModal && loginModal) {
+        closeModal.addEventListener('click', () => {
+            loginModal.classList.remove('show');
+        });
+
+        // Close modal when clicking outside
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.remove('show');
+            }
+        });
+    }
+
+    // Get OTP Button Handler
+    const getOtpBtn = document.getElementById('getOtpBtn');
+
+    if (getOtpBtn && loginModal) {
+        getOtpBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            // Show success alert
+            alert('Login Successful!');
+            
+            // Close modal
+            loginModal.classList.remove('show');
+            
+            // Redirect to home page (refresh current page)
+            window.location.href = 'index.html';
+        });
+    }
+});
+</script>
+
+
+
+      <section>
+      <div class="desserts">
+    <h1>All Desserts</h1>
+    <div class="dessert-grid">
+      <!-- Repeat this block for each dessert -->
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Component 2.png"  alt="Butterscotch Pastries" />
+        <h3>Butterscotch Pastries</h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/extravagant-blackforest-past0159blac-CCC_0 1.png" alt="Black Forest Pastry" />
+        <h3>Black Forest Pastry</h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+      
+       <div class="dessert-card">
+        <img src="The Dessert house (2)/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (3).png"  alt="Black Forest Pastry" />
+        <h3>Red Velvet Cake</h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (2).png" alt="Black Forest Pastry" />
+        <h3>Kitkat Brownie</h3>
+        <p>Rs 119/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (1).png" alt="Black Forest Pastry" />
+        <h3>Classic Walnut Brownie</h3>
+        <p>Rs 119/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA.png" alt="Black Forest Pastry" />
+        <h3>Double Chocolate  Brownie</h3>
+        <p>Rs 119/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/sq-chocochips-oreo-jar-cake-jar249chocoreo-AA 1.png" alt="Black Forest Pastry" />
+        <h3>Oreo Single Jar Cake</h3>
+        <p>Rs 149/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Component 8.png" alt="Black Forest Pastry" />
+        <h3>Fruit Single Jar Cake</h3>
+        <p>Rs 149/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/red-velvet-single-jar-cake-jar1288redv-AAA 1.png" alt="Black Forest Pastry" />
+        <h3>Red Velvet Single Jar Cake</h3>
+        <p>Rs 149/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+
+<div class="dessert-card">
+        <img src="The Dessert house (2)/sq-chocochips-oreo-jar-cake-jar249chocoreo-AA 1 (3).png" alt="Black Forest Pastry" />
+        <h3>Dense Loaf Tea Cake</h3>
+        <p>Rs 299/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/fruit-single-jar-cake-jar1286fruit-AAA 1 (3).png" alt="Black Forest Pastry" />
+        <h3>Marble Tea Cake</h3>
+        <p>Rs 299/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/red-velvet-single-jar-cake-jar1288redv-AAA 1 (3).png" alt="Black Forest Pastry" />
+        <h3>Multi Grain Tea Cake</h3>
+        <p>Rs 299/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/sq-chocochips-oreo-jar-cake-jar249chocoreo-AA 1 (2).png" alt="Black Forest Pastry" />
+        <h3>kitkat Cupcakes </h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/fruit-single-jar-cake-jar1286fruit-AAA 1 (2).png" alt="Black Forest Pastry" />
+        <h3>Oreo cupcake</h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/red-velvet-single-jar-cake-jar1288redv-AAA 1 (2).png" alt="Black Forest Pastry" />
+        <h3>Pineapple Cupcake</h3>
+        <p>Rs 99/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/sq-chocochips-oreo-jar-cake-jar249chocoreo-AA 1 (1).png" alt="Black Forest Pastry" />
+        <h3>Banoffe High Tart</h3>
+        <p>Rs 150/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Component 31.png" alt="Black Forest Pastry" />
+        <h3>Lemon Tart</h3>
+        <p>Rs 150/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Component 30.png" alt="Black Forest Pastry" />
+        <h3>Choclate Tart</h3>
+        <p>Rs 150/-</p>
+        <button>Order Online</button>
+      </div>
+
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/sq-chocochips-oreo-jar-cake-jar249chocoreo-AA 1 (4).png" alt="Black Forest Pastry" />
+        <h3>Set of Six Assorted</h3>
+        <p>Rs 749/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/Component 36.png" alt="Black Forest Pastry" />
+        <h3>Set of Six Assorted Pastries</h3>
+        <p>Rs 749/-</p>
+        <button>Order Online</button>
+      </div>
+
+      <div class="dessert-card">
+        <img src="The Dessert house (2)/red-velvet-single-jar-cake-jar1288redv-AAA 1 (4).png" alt="Black Forest Pastry" />
+        <h3>Set of Six Mulit Flavored cupcakes</h3>
+        <p>Rs 749/-</p>
+        <button>Order Online</button>
+      </div>
+    </div>
+  </div>
+  </section>
+
+ <!-- Footer Section -->
+    <footer class="dessert-footer">
+        <div class="footer-scallop">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" preserveAspectRatio="none">
+                <path d="
+                    M0,40
+                    C60,70 120,70 180,40
+                    C240,10 300,10 360,40
+                    C420,70 480,70 540,40
+                    C600,10 660,10 720,40
+                    C780,70 840,70 900,40
+                    C960,10 1020,10 1080,40
+                    C1140,70 1200,70 1260,40
+                    L1200,0 L0,0 Z"
+                    fill="#710125"/>
+            </svg>
+        </div>
+        <div class="footer-inner">
+            <div class="footer-col footer-brand">
+                <div class="brand-logo">
+                    <span class="cupcake">
+                        <img src="The Dessert house (2)/Group 8.png" alt="Logo">
+                    </span>
+                </div>
+                <div class="brand-name">The Dessert House</div>
+            </div>
+            <div class="footer-col footer-links">
+                <h3>Quick links</h3>
+                <div class="links-grid">
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="all dessert.html">Desserts</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="privacy policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms and Conditions</a></li>
+                        <li><a href="refund policy.html">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-col footer-contact">
+                <ul>
+                    <li><span class="icon">📞</span> +91 987 654 3210</li>
+                    <li><span class="icon">✉️</span> Contact@thedesserthouse.in</li>
+                </ul>
+                <div class="social-row">
+                    <a href="#" class="social yt">▶</a>
+                    <a href="#" class="social fb">f</a>
+                    <a href="#" class="social ig">⌾</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            2024 @thedesserthousein
+        </div>
+    </footer>
+
+
+
+</body>
+</html>
